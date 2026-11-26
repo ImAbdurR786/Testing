@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+h2{
+    color: White;
+}
+
+.head {
+    background-color: rgb(15, 23, 42);
+    height: 200px;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+.container {
+    background-color:	rgb(248, 250, 252);
+    height: 700px;
+}
+.announcement {
+    background-color: rgb(13, 148, 136);
+    height: 40px;
+    width: 100%;
+    z-index: 1;
+}
+.innercontainer {
+    display: flex;
+}
+.SideBar {
+    background-color: rgb(241, 245, 249);
+    height: 660px;
+    width: 250px;
+}
+.Register {
+    background-color: white;
+    margin-left: 100px;
+    height: 660px;
+    width: 1500px;
+    display: flex;
+}
+.eregister {
+    margin: auto;
+    height: 600px;
+    width: 1400px;
+}
+.search{
+    background-color: rgb(203, 213, 225);
+    margin-top: 10px;
+    margin-left: 20px;
+    height: 60px;
+    width: 1350px;
+}
+.excel{
+    background-color: 	rgb(30, 58, 138);
+        margin-top: 10px;
+    margin-left: 20px;
+    height: 520px;
+    width: 1350px;
+}
+
+.footer {
+    background-color: black;
+    height: 20px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
